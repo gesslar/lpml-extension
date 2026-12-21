@@ -18,8 +18,6 @@ See [LPML-SPEC.md](https://spec.gesslar.dev/lpml/) for the complete specificatio
 - Bracket matching and auto-closing
 - Comment toggling
 
-![Syntax Highlighting](./assets/highlighting.png)
-
 ## Credits
 
 This extension builds on work from [better-json5](https://github.com/BlueGlassBlock/better-json5) by BlueGlassBlock.
