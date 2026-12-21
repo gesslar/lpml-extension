@@ -2,8 +2,6 @@
 
 > Syntax highlighting for LPML (LPC Markup Language) files in Visual Studio Code
 
-</div>
-
 LPML is a human-friendly data serialization format designed for MUD configuration files. It extends JSON5 with features like spacey keys, file includes, string concatenation, and multiline string folding.
 
 See [LPML-SPEC.md](https://spec.gesslar.dev/lpml/) for the complete specification.
@@ -31,3 +29,10 @@ LPML specification and language design by Gesslar for the Oxidus MUD codebase.
 ## License
 
 `lpml` is released under the [0BSD](LICENSE.txt).
+
+This package includes or depends on third-party components under their own
+licenses:
+
+| Dependency | License |
+| --- | --- |
+| [@gesslar/lpml-language-tmgrammar-hl](https://github.com/gesslar/lpml-language-tmgrammar-hl) | 0BSD |
