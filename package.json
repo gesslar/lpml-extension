@@ -2,7 +2,7 @@
   "name": "lpml",
   "displayName": "LPML stands for LPC Markup Language",
   "description": "Syntax highlighting for LPML (LPC Markup Language) files.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "engines": {
     "vscode": ">=1.104.0",
     "node": ">=24"
