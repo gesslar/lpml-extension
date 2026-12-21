@@ -19,7 +19,7 @@
   "scripts": {
     "pr": "gt submit -p --ai",
     "prepackage": "node scripts/assure-clean-vsix-directory.mjs",
-    "package": "npx @vscode/vsce package --no-dependencies --skip-license -o vsix/",
+    "package": "npx @vscode/vsce package --skip-license -o vsix/",
     "premarket": "npm run package",
     "publish:vsce": "npm run premarket && npx @vscode/vsce publish --packagePath vsix/*.vsix --pat $VSX_MARKETPLACE_ACCESS_TOKEN",
     "publish:ovsx": "npm run premarket && npx ovsx publish --packagePath vsix/*.vsix --pat $OVSX_ACCESS_TOKEN",
@@ -45,8 +45,11 @@
       {
         "language": "lpml",
         "scopeName": "source.lpml",
-        "path": "./syntaxes/lpml.tmLanguage.json"
+        "path": "./node_modules/@gesslar/lpml-language-tmgrammar-hl/lpml.tmLanguage.json"
       }
     ]
+  },
+  "dependencies": {
+    "@gesslar/lpml-language-tmgrammar-hl": "^1.0.3"
   }
 }
